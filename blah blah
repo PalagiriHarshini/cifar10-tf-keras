@@ -1,0 +1,2 @@
+var editor = ace.edit(document.querySelector(".ace_editor"));
+editor.insert(prompt("Paste your code here:"));
